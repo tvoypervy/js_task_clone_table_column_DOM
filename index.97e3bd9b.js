@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var e=document.querySelector("table");e&&["thead","tbody","tfoot"].forEach(function(t){var r=e.querySelector(t);if(r){var o=!0,n=!1,a=void 0;try{for(var l,c=r.rows[Symbol.iterator]();!(o=(l=c.next()).done);o=!0){var d=l.value,f=d.cells,i=f[1];if(i&&0!==f.length){var u=i.cloneNode(!0),v=f.length-1,y=f[v];d.insertBefore(u,y)}}}catch(e){n=!0,a=e}finally{try{o||null==c.return||c.return()}finally{if(n)throw a}}}})});
+//# sourceMappingURL=index.97e3bd9b.js.map
